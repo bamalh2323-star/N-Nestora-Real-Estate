@@ -1,0 +1,6 @@
+{
+  "name": "Nestora Real Estate",
+  "description": "Nestora Real Estate - Elite architectural design and luxury real estate agency website with interactive portfolio browser, luxury cost estimator, and appointment booking scheduler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
