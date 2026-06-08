@@ -73,7 +73,7 @@ export default function Footer() {
 
         {/* Lower copyright bar */}
         <div className="pt-8 border-t border-dark-border flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] font-sans text-gray-500">
-          <p>© {currentYear} BASMALH ALHAJJ. Tüm hakları saklıdır.</p>
+          <p>© {currentYear} بسملة الحاج. Tüm hakları saklıdır.</p>
           <div className="flex items-center gap-1.5 font-bold">
             <Sparkles className="w-3.5 h-3.5 text-gold-400" /> Sürdürülebilir Gelecek İnşa Ediyoruz
           </div>
